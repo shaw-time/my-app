@@ -1,0 +1,13 @@
+footer {
+  position: fixed;          /* stays at the top */
+  bottom: 0;
+  left: 0;
+  width: 100%;              /* full width */
+  display: flex;
+  justify-content:space-between; /* tlogo left, links right */
+  align-items: center;
+  padding: 15px 30px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* subtle shadow */
+  z-index: 1000;            /* stays above other elements */
+}

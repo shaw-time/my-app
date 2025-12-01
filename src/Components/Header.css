@@ -1,0 +1,74 @@
+header {
+  position: fixed;          /* stays at the top */
+  top: 0;
+  left: 0;
+  width: 100%;              /* full width */
+  display: flex;
+  justify-content:flex-end; /* tlogo left, links right */
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #b67f7f; /* light background */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* subtle shadow */
+  z-index: 1000;            /* stays above other elements */
+}
+/* Logo/title */
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+/* Navigation list */
+header nav ul {
+  list-style: none;
+  display:flex;
+  flex-wrap: wrap;
+  gap: 20px;                /* spacing between links */
+  margin: 0px;
+  padding: 5px;
+}
+
+/* Links */
+header nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+  color: #8f9fb1;           /* highlight on hover */
+}
+
+/* Optional: add spacing below header so content isn't hidden */
+body {
+  margin: 0;
+  padding-top: 70px;        /* equal to header height */
+  height: 100vh; 
+  display: flex;
+  
+
+
+}
+
+
+@media (max-width: 600px) {
+  header nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+/* Smooth hover effect for nav links */
+.nav-link {
+  transition: color 0.3s, text-decoration 0.3s;
+}
+
+.nav-link:hover {
+  color: #07d6ff;       /* gold/yellow hover color */
+  text-decoration: underline;
+}
+
+
+
